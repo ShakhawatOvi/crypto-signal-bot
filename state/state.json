@@ -10,7 +10,12 @@
     "ZEC": "2026-11-13T20:47:21+00:00",
     "PEPE": "2026-11-17T11:26:18+00:00"
   },
-  "holding_alerts": {},
+  "holding_alerts": {
+    "BTC": {
+      "type": "CRITICAL",
+      "time": "2026-12-08T04:59:18+00:00"
+    }
+  },
   "history": [
     {
       "symbol": "ZEC",
@@ -32,7 +37,7 @@
     }
   ],
   "last_update_id": 869518769,
-  "last_summary_date": "2026-12-07",
+  "last_summary_date": "2026-12-08",
   "env_holdings_added": [],
-  "last_run": "2026-12-07T15:08:52+00:00"
+  "last_run": "2026-12-08T04:59:18+00:00"
 }
